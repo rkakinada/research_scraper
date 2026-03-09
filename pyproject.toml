@@ -1,0 +1,14 @@
+[project]
+name = "research-scraper"
+version = "0.1.0"
+description = "Daily digest of trending DSP/ML/medicine research papers"
+requires-python = ">=3.10"
+dependencies = [
+    "arxiv>=2.1.0",
+    "biopython>=1.83",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+research-scraper = "src.main:main"

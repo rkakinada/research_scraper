@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/seen_papers.json
+data/latest_digest.md
+data/scraper.log
+data/scraper_error.log
+*.egg-info/
+dist/
+build/
